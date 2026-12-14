@@ -1,4 +1,4 @@
-# A Plethora of Paladins for 1e FRPG, v0.2.0
+# A Plethora of Paladins for 1e FRPG, v0.2.1
 
 An optional class module for the 1e FRPG system for Foundry VTT (system 0.40.0 or later). It adds a holy warrior for each alignment other than lawful good: the myrikhan (NG), garath (CG), lyan (LN), paramander (N), fantra (CN), illrigger (LE) and arrikhan (NE). In the article they are classes for non-player characters. Turn the module on or off in Manage Modules.
 

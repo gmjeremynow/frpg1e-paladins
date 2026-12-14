@@ -1,0 +1,12 @@
+.pl-tab .hint { color: #6b5f4a; font-size: 11px; }
+.pl-tab .pl-table { width: 100%; border-collapse: collapse; margin: 4px 0; }
+.pl-tab .pl-table th { text-align: left; width: 9em; color: #6b5f4a; font-weight: normal; vertical-align: top; }
+.pl-tab .pl-table td, .pl-tab .pl-table th { padding: 2px 4px; border-bottom: 1px solid #ddd3bd; vertical-align: top; }
+.pl-tab button { width: auto; display: inline-block; }
+.pl-tab .pl-list { margin: 2px 0 4px 1.2em; padding: 0; }
+.pl-tab .pl-list li { margin-bottom: 3px; }
+.pl-tab .pl-later { color: #9a917e; }
+.pl-src { font-size: 0.85em; color: var(--color-text-secondary, #555); font-style: italic; }
+table.pl-ref { font-size: 0.85em; border-collapse: collapse; width: 100%; }
+table.pl-ref th, table.pl-ref td { padding: 1px 4px; border-bottom: 1px solid rgba(0,0,0,0.1); text-align: left; }
+.pl-tab ol.pl-list { margin: 2px 0 4px 1.4em; padding: 0; } .pl-tab ol.pl-list li { margin-bottom: 3px; }

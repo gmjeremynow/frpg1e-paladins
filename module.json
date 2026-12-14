@@ -1,0 +1,36 @@
+{
+  "id": "frpg1e-paladins",
+  "title": "A Plethora of Paladins (Dragon #106) for 1e FRPG",
+  "description": "Seven optional holy warrior classes for 1e FRPG, one for each alignment other than lawful good, based on Christopher Wood's article \"A plethora of paladins\" (Dragon #106, February 1986): the myrikhan (NG), garath (CG), lyan (LN), paramander (N), fantra (CN), illrigger (LE) and arrikhan (NE). Rules restated in plain words, with their tables, spells, special abilities and followers. Adds a Holy Warrior tab and compendia. Turn it on or off in Manage Modules.",
+  "version": "0.2.1",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "Jeremy Clifford"
+    }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "frpg1e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "0.40.0"
+        }
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/paladins.mjs"
+  ],
+  "styles": [
+    "styles/paladins.css"
+  ],
+  "library": false,
+  "url": "https://github.com/gmjeremynow/frpg1e-paladins",
+  "manifest": "https://github.com/gmjeremynow/frpg1e-paladins/releases/latest/download/module.json",
+  "download": "https://github.com/gmjeremynow/frpg1e-paladins/releases/download/v0.2.1/frpg1e-paladins.zip"
+}

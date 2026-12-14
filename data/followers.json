@@ -1,0 +1,897 @@
+{
+ "tables": {
+  "myrikhan": [
+   [
+    1,
+    3,
+    "1-4 clerics of 5th-8th level"
+   ],
+   [
+    4,
+    7,
+    "2-8 clerics of 3rd-6th level"
+   ],
+   [
+    8,
+    12,
+    "2-16 clerics of 2nd-5th level"
+   ],
+   [
+    13,
+    18,
+    "2-20 clerics of 1st-3rd level"
+   ],
+   [
+    19,
+    21,
+    "1-4 cloistered clerics (Best of Dragon vol. 4, p.7) of 1st-4th level"
+   ],
+   [
+    22,
+    24,
+    "1-4 fighters of 5th-8th level"
+   ],
+   [
+    25,
+    28,
+    "2-8 fighters of 3rd-6th level"
+   ],
+   [
+    29,
+    33,
+    "2-16 fighters of 2nd-5th level"
+   ],
+   [
+    34,
+    38,
+    "2-20 fighters of 2nd-5th level"
+   ],
+   [
+    39,
+    41,
+    "1 ranger of 1st-4th level"
+   ],
+   [
+    42,
+    45,
+    "1 myrikhan of 1st-4th level"
+   ],
+   [
+    46,
+    52,
+    "4-40 men-at-arms, 1-6 hp each"
+   ],
+   [
+    53,
+    53,
+    "11-30 aarakocra (one tribe)"
+   ],
+   [
+    54,
+    54,
+    "1-2 magic-users of 5th-8th level"
+   ],
+   [
+    55,
+    55,
+    "2-5 magic-users of 3rd-6th level"
+   ],
+   [
+    56,
+    56,
+    "3-6 magic-users of 2nd-5th level"
+   ],
+   [
+    57,
+    57,
+    "2-8 magic-users of 1st-3rd level"
+   ],
+   [
+    58,
+    58,
+    "1-4 illusionists of 1st-4th level"
+   ],
+   [
+    59,
+    66,
+    "1-10 unskilled persons, 1-6 hp each"
+   ],
+   [
+    67,
+    67,
+    "1 healer of 1st-4th level"
+   ],
+   [
+    68,
+    69,
+    "1-3 experienced cooks, 1-4 hp each"
+   ],
+   [
+    70,
+    71,
+    "1 smith (Best of Dragon vol. 4, p.26) of 1st-6th level"
+   ],
+   [
+    72,
+    73,
+    "1-4 carpenters of 1-6 hp each"
+   ],
+   [
+    74,
+    76,
+    "1-4 farmers of 1-4 hp each, plus their families (one mate and 1-4 children of 1-3 hp each per farmer)"
+   ],
+   [
+    77,
+    78,
+    "1 tailor of 1-4 hp"
+   ],
+   [
+    79,
+    80,
+    "1-3 miners of 2-5 hp each"
+   ],
+   [
+    81,
+    82,
+    "1-3 scribes (Best of Dragon vol. 4, p.23) of 1st-4th level"
+   ],
+   [
+    83,
+    85,
+    "1-3 stablemen of 1-4 hp each"
+   ],
+   [
+    86,
+    88,
+    "1-4 chambermaids of 1-2 hp each"
+   ],
+   [
+    89,
+    91,
+    "1 maid/manservant of 1-4 hp"
+   ],
+   [
+    92,
+    92,
+    "1 baku"
+   ],
+   [
+    93,
+    93,
+    "1 dragon horse (mount)"
+   ],
+   [
+    94,
+    94,
+    "1-4 firbolg giants"
+   ],
+   [
+    95,
+    95,
+    "1 itinerant grim"
+   ],
+   [
+    96,
+    96,
+    "1 moon dog"
+   ],
+   [
+    97,
+    97,
+    "5-20 pech plus females and young"
+   ],
+   [
+    98,
+    98,
+    "1 pseudodragon"
+   ],
+   [
+    99,
+    99,
+    "1-4 NPCs of any neutral good class or subclass"
+   ],
+   [
+    100,
+    100,
+    "DM's choice"
+   ]
+  ],
+  "garath": [
+   [
+    1,
+    20,
+    "1-4 clerics of 1st level"
+   ],
+   [
+    21,
+    30,
+    "1-2 clerics of 2nd level"
+   ],
+   [
+    31,
+    56,
+    "1-6 0-level men-at-arms of 1-6 hp each"
+   ],
+   [
+    57,
+    76,
+    "1-4 fighters of 1st level"
+   ],
+   [
+    77,
+    86,
+    "1-2 fighters of 2nd level"
+   ],
+   [
+    87,
+    91,
+    "1 scribe (Best of Dragon vol. 4, p.23) of 1st-3rd level"
+   ],
+   [
+    92,
+    96,
+    "1 cloistered cleric (Best of Dragon vol. 4, p.7) of 1st-2nd level"
+   ],
+   [
+    97,
+    97,
+    "1 pegasus (mount)"
+   ],
+   [
+    98,
+    98,
+    "1 faerie dragon"
+   ],
+   [
+    99,
+    99,
+    "1-3 NPCs of any chaotic good-aligned class or subclass"
+   ],
+   [
+    100,
+    100,
+    "DM's choice"
+   ]
+  ],
+  "lyan": [
+   [
+    1,
+    2,
+    "1-4 fighters of 5th-8th level"
+   ],
+   [
+    3,
+    5,
+    "2-8 fighters of 3rd-6th level"
+   ],
+   [
+    6,
+    9,
+    "2-16 fighters of 2nd-5th level"
+   ],
+   [
+    10,
+    14,
+    "2-20 fighters of 1st-3rd level (printed “1st-34d”)"
+   ],
+   [
+    15,
+    21,
+    "4-40 0-level men-at-arms of 1-6 hp each"
+   ],
+   [
+    22,
+    24,
+    "3-6 magic-users of 2nd-5th level"
+   ],
+   [
+    25,
+    28,
+    "2-8 magic-users of 1st-3rd level"
+   ],
+   [
+    29,
+    30,
+    "1-4 illusionists of 1st-4th level"
+   ],
+   [
+    31,
+    32,
+    "1-2 assassins of 4th-6th level"
+   ],
+   [
+    33,
+    35,
+    "1-4 assassins of 2nd-4th level"
+   ],
+   [
+    36,
+    40,
+    "2-8 assassins of 1st-3rd level"
+   ],
+   [
+    41,
+    42,
+    "1-3 thieves of 4th-8th level"
+   ],
+   [
+    43,
+    45,
+    "1-6 thieves of 2nd-5th level"
+   ],
+   [
+    46,
+    49,
+    "2-12 thieves of 1st-4th level"
+   ],
+   [
+    50,
+    55,
+    "2-20 thieves of 1st-2nd level"
+   ],
+   [
+    56,
+    61,
+    "1-12 unskilled persons of 1-6 hp each"
+   ],
+   [
+    62,
+    66,
+    "1-12 unskilled persons of 1-4 hp each"
+   ],
+   [
+    67,
+    69,
+    "1-12 unskilled persons of 1-8 hp each"
+   ],
+   [
+    70,
+    71,
+    "1-3 experienced cooks of 1-4 hp each"
+   ],
+   [
+    72,
+    73,
+    "1 smith (Best of Dragon vol. 4, p.26) of 1st-6th level"
+   ],
+   [
+    74,
+    75,
+    "1-4 carpenters of 1-6 hp each"
+   ],
+   [
+    76,
+    78,
+    "1-4 farmers of 1-4 hp each and their families (one mate and 1-4 children of 1-3 hp each per farmer)"
+   ],
+   [
+    79,
+    80,
+    "1 tailor of 1-4 hp"
+   ],
+   [
+    81,
+    82,
+    "1-3 miners of 2-5 hp each"
+   ],
+   [
+    83,
+    85,
+    "1-3 scribes (Best of Dragon vol. 4, p.23) of 1st-4th level"
+   ],
+   [
+    86,
+    88,
+    "1-3 stablemen of 1-4 hp each"
+   ],
+   [
+    89,
+    91,
+    "1-4 chambermaids of 1-2 hp each"
+   ],
+   [
+    92,
+    94,
+    "1 maid/manservant of 1-4 hp"
+   ],
+   [
+    95,
+    95,
+    "1 pride of wemics"
+   ],
+   [
+    96,
+    99,
+    "1-4 NPCs of any lawful neutral class or subclass"
+   ],
+   [
+    100,
+    100,
+    "DM's choice"
+   ]
+  ],
+  "illrigger": [
+   [
+    1,
+    8,
+    "1-10 thieves of 1st level"
+   ],
+   [
+    9,
+    14,
+    "1-8 thieves of 1st-2nd level"
+   ],
+   [
+    15,
+    19,
+    "1-6 thieves of 1st-4th level"
+   ],
+   [
+    20,
+    23,
+    "1-4 thieves of 2nd-5th level"
+   ],
+   [
+    24,
+    26,
+    "1-2 thieves of 3rd-6th level"
+   ],
+   [
+    27,
+    28,
+    "1 thief of 4th-7th level"
+   ],
+   [
+    29,
+    31,
+    "1-4 assassins of 1st-2nd level"
+   ],
+   [
+    32,
+    32,
+    "1 assassin of 3rd-6th level"
+   ],
+   [
+    33,
+    35,
+    "1-6 magic-users of 1st level"
+   ],
+   [
+    36,
+    37,
+    "1-4 magic-users of 1st-2nd level"
+   ],
+   [
+    38,
+    38,
+    "1-2 magic-users of 2nd-5th level"
+   ],
+   [
+    39,
+    40,
+    "1-2 illusionists of 1st-2nd level"
+   ],
+   [
+    41,
+    41,
+    "1 illusionist of 2nd-4th level"
+   ],
+   [
+    42,
+    46,
+    "1-6 clerics of 1st-4th level"
+   ],
+   [
+    47,
+    49,
+    "1-3 clerics of 2nd-5th level"
+   ],
+   [
+    50,
+    51,
+    "1-2 clerics of 4th-7th level"
+   ],
+   [
+    52,
+    52,
+    "1 cleric of 5th-8th level"
+   ],
+   [
+    53,
+    53,
+    "1-2 cloistered clerics (Best of Dragon vol. 4, p.7) of 1st-4th level"
+   ],
+   [
+    54,
+    61,
+    "4-40 0-level men-at-arms of 1-6 hp each"
+   ],
+   [
+    62,
+    67,
+    "1-10 fighters of 1st level"
+   ],
+   [
+    68,
+    72,
+    "1-8 fighters of 1st-4th level"
+   ],
+   [
+    73,
+    76,
+    "1-6 fighters of 2nd-5th level"
+   ],
+   [
+    77,
+    79,
+    "1-4 fighters of 3rd-6th level"
+   ],
+   [
+    80,
+    81,
+    "1-2 fighters of 4th-7th level"
+   ],
+   [
+    82,
+    82,
+    "1 cavalier of 1st-6th level"
+   ],
+   [
+    83,
+    84,
+    "1 hellcat or hell hound"
+   ],
+   [
+    85,
+    85,
+    "6-24 mites"
+   ],
+   [
+    86,
+    86,
+    "1 penanggalan"
+   ],
+   [
+    87,
+    87,
+    "20-200 duergar plus females and young"
+   ],
+   [
+    88,
+    88,
+    "20-200 orcs plus females and young"
+   ],
+   [
+    89,
+    89,
+    "30-300 goblins plus females and young"
+   ],
+   [
+    90,
+    90,
+    "10-100 hobgoblins plus females and young"
+   ],
+   [
+    91,
+    91,
+    "1 blue dragon"
+   ],
+   [
+    92,
+    92,
+    "1 ghost"
+   ],
+   [
+    93,
+    93,
+    "1 spectre"
+   ],
+   [
+    94,
+    94,
+    "1 wight"
+   ],
+   [
+    95,
+    95,
+    "1 wraith"
+   ],
+   [
+    96,
+    96,
+    "2 manticore"
+   ],
+   [
+    97,
+    97,
+    "1-8 fire giants plus females and young"
+   ],
+   [
+    98,
+    98,
+    "1-4 NPCs of any lawful evil class or subclass"
+   ],
+   [
+    99,
+    99,
+    "Special: roll on the special follower subtable"
+   ],
+   [
+    100,
+    100,
+    "DM's choice"
+   ]
+  ],
+  "arrikhan": [
+   [
+    1,
+    8,
+    "1-10 thieves of 1st level"
+   ],
+   [
+    9,
+    15,
+    "1-8 thieves of 1st-2nd level"
+   ],
+   [
+    16,
+    21,
+    "1-6 thieves of 1st-4th level"
+   ],
+   [
+    22,
+    26,
+    "1-4 thieves of 2nd-5th level"
+   ],
+   [
+    27,
+    30,
+    "1-2 thieves of 3rd-6th level"
+   ],
+   [
+    31,
+    33,
+    "1 thief of 4th-7th level"
+   ],
+   [
+    34,
+    37,
+    "1-4 assassins of 1st-2nd level"
+   ],
+   [
+    38,
+    40,
+    "1 assassin of 3rd-6th level"
+   ],
+   [
+    41,
+    44,
+    "1-2 magic-users of 1st level"
+   ],
+   [
+    45,
+    46,
+    "1 illusionist of 1st level"
+   ],
+   [
+    47,
+    48,
+    "1-2 clerics of 1st level"
+   ],
+   [
+    49,
+    56,
+    "4-40 0-level men-at-arms of 1-6 hp each"
+   ],
+   [
+    57,
+    63,
+    "1-10 fighters of 1st level"
+   ],
+   [
+    64,
+    69,
+    "1-8 fighters of 1st-4th level"
+   ],
+   [
+    70,
+    74,
+    "1-6 fighters of 2nd-5th level"
+   ],
+   [
+    75,
+    78,
+    "1-4 fighters of 3rd-6th level"
+   ],
+   [
+    79,
+    81,
+    "1-2 fighters of 4th-7th level"
+   ],
+   [
+    82,
+    83,
+    "1 death dog"
+   ],
+   [
+    84,
+    85,
+    "1 ettercap plus spiders: roll on the spider subtable once for each 10 hp of the ettercap"
+   ],
+   [
+    86,
+    87,
+    "1 forlarren"
+   ],
+   [
+    88,
+    90,
+    "20-200 grimlocks plus females and young"
+   ],
+   [
+    91,
+    92,
+    "1-4 fomorian giants"
+   ],
+   [
+    93,
+    94,
+    "1 night hag"
+   ],
+   [
+    95,
+    96,
+    "1-6 wyverns"
+   ],
+   [
+    97,
+    98,
+    "1-4 NPCs of any neutral evil-aligned class or subclass"
+   ],
+   [
+    99,
+    99,
+    "Special: roll on the special follower subtable (9th level or above only; reroll otherwise)"
+   ],
+   [
+    100,
+    100,
+    "DM's choice"
+   ]
+  ]
+ },
+ "race": {
+  "myrikhan": "Roll d20: 1-3 elf; 4-5 half-elf; 6-8 gnome; 9-11 human; 12-18 same race as the myrikhan; 19-20 halfling.",
+  "garath": "Most followers of a garath are human (80%), but elves and half-elves are often seen with them.",
+  "lyan": "Roll d20: 1 elf (30%) or half-elf (70%); 2-5 dwarf; 6-8 gnome; 9-10 human; 11-14 same race as the lyan; 15-17 half-orc; 18-20 halfling.",
+  "illrigger": "Roll d20: 1-3 dwarf; 4-7 half-orc; 8 elf (5%), drow (75%), half-elf (20%); 9-11 human; 12-17 same race as the illrigger; 18 halfling; 19-20 gnome."
+ },
+ "special": {
+  "illrigger": [
+   "1d12",
+   [
+    [
+     1,
+     2,
+     "1 styx devil"
+    ],
+    [
+     3,
+     3,
+     "1-3 abishai (any color)"
+    ],
+    [
+     4,
+     4,
+     "1 pit fiend"
+    ],
+    [
+     5,
+     6,
+     "1-2 horned devils"
+    ],
+    [
+     7,
+     7,
+     "1-2 bone devils"
+    ],
+    [
+     8,
+     8,
+     "1 ice devil"
+    ],
+    [
+     9,
+     10,
+     "1 rakshasa"
+    ],
+    [
+     11,
+     12,
+     "1 imp"
+    ]
+   ]
+  ],
+  "arrikhan": [
+   "1d6",
+   [
+    [
+     1,
+     1,
+     "1 fog giant"
+    ],
+    [
+     2,
+     2,
+     "1 mezzodaemon"
+    ],
+    [
+     3,
+     3,
+     "1 nycadaemon"
+    ],
+    [
+     4,
+     5,
+     "1 skeleton warrior plus 10-29 skeletons"
+    ],
+    [
+     6,
+     6,
+     "1 lich"
+    ]
+   ]
+  ]
+ },
+ "spiders": [
+  "1d100",
+  [
+   [
+    1,
+    18,
+    "10-40 tarantulas (mild poison)"
+   ],
+   [
+    19,
+    36,
+    "2-40 trap-door spiders (mild)"
+   ],
+   [
+    37,
+    54,
+    "2-8 wolf spiders (stronger)"
+   ],
+   [
+    55,
+    72,
+    "2-12 lynx spiders (stronger)"
+   ],
+   [
+    73,
+    90,
+    "1-6 black widow spiders (fatally strong)"
+   ],
+   [
+    91,
+    93,
+    "1-8 giant spiders (stronger)"
+   ],
+   [
+    94,
+    96,
+    "1-12 huge spiders (stronger)"
+   ],
+   [
+    97,
+    99,
+    "2-20 large spiders (mild)"
+   ],
+   [
+    100,
+    100,
+    "1-4 phase spiders (fatally strong)"
+   ]
+  ]
+ ]
+}
